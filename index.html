@@ -127,6 +127,20 @@
     padding-top: 3px;
   }
 
+  /* ===== Closing quote ===== */
+  blockquote.motto{
+    margin: 40px 0 0;
+    padding: 0;
+    font-style: italic;
+    font-size: 15.5px;
+    line-height: 1.6;
+  }
+  blockquote.motto p{
+    margin: 0;
+    color: var(--ink-mute);
+  }
+  blockquote.motto p + p{ margin-top: 6px; }
+
   /* ===== Publications ===== */
   .pub{
     padding: 18px 0;
@@ -318,6 +332,11 @@
         me.</span>
       </li>
     </ul>
+
+    <blockquote class="motto">
+      <p>&ldquo;And it chose a good one: To be rather than to seem.&rdquo;</p>
+      <p>&ldquo;To be rather than to seem.&rdquo;</p>
+    </blockquote>
   </section>
 
   <!-- ============ PUBLICATIONS ============ -->
@@ -512,7 +531,7 @@
 
   <footer>
     <span>© Haoxiang Wan</span>
-    <span>Last updated October 2026</span>
+    <span>Last updated December 2026</span>
   </footer>
 
 </div>
